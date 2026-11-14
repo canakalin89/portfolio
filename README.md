@@ -50,7 +50,7 @@ Okul ekranları için hazırlanmış interaktif dijital pano.
 - React 19
 - TypeScript
 - Vite
-- Tailwind CSS CDN
+- Tailwind CSS 4 (Vite eklentisiyle derleme sırasında)
 
 ## Yerel Çalıştırma
 
@@ -69,8 +69,9 @@ npm run build
 
 ## Notlar
 
-- Site Netlify üzerinde yayındadır.
-- Ana proje listesi `App.tsx` içinde tutulur.
+- Site Netlify üzerinde yayındadır; derleme ayarları `netlify.toml` içindedir.
+- Ana proje listesi `App.tsx`, stiller `index.css` içinde tutulur.
+- Kök dizine kopyalanması gereken statik dosyalar (favicon, Google doğrulama dosyası) `public/` klasöründedir.
 - Tasarım koyu temalı, kart tabanlı bir proje vitrini olarak düzenlenmiştir.
 
 ---
