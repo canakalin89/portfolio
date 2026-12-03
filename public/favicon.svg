@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" rx="8" fill="#4f46e5"/>
-  <text x="16" y="16" dominant-baseline="central" text-anchor="middle"
-        fill="white" font-family="Inter,Arial,sans-serif"
-        font-size="13" font-weight="700" letter-spacing="-0.5">CA</text>
+  <rect width="32" height="32" fill="#f5f0e6"/>
+  <rect x="2" y="2" width="28" height="28" fill="none" stroke="#1a1a1e" stroke-width="2.5"/>
+  <path d="M8 24.5c5-1.2 11-1.2 16 0" fill="none" stroke="#b42318" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M20.5 9.5a6.2 6.2 0 1 0 0 10" fill="none" stroke="#1a1a1e" stroke-width="3.2" stroke-linecap="square"/>
 </svg>
