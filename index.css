@@ -325,3 +325,32 @@
     }
   }
 }
+
+/* --- Eklenen bölümler --- */
+@layer components {
+  .section-gap { margin-top: 4.5rem; }
+
+  .card-note {
+    border-top: 1px solid rgba(148, 163, 184, 0.12);
+    color: #64748b;
+    font-size: 12px;
+    font-weight: 600;
+    margin-top: 1.25rem;
+    padding-top: 1rem;
+  }
+
+  .status-pill {
+    background: rgba(52, 211, 153, 0.1);
+    border: 1px solid rgba(52, 211, 153, 0.25);
+    border-radius: 9999px;
+    color: #6ee7b7;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 4px 12px;
+    white-space: nowrap;
+  }
+
+  @media (min-width: 1024px) {
+    .milestones-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+}
