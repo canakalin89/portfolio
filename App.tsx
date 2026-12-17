@@ -45,6 +45,14 @@ const featured = {
 
 const schoolProjects: Project[] = [
     {
+        title: 'Word Drift',
+        subtitle: 'İngilizce kelime oyunu',
+        description: 'İngilizce ipucunu oku, doğru kelimeye dokun ya da taşı hedefe sürükle. 24 bölümde kelimeleri pekiştir, zorlandıklarını tekrar oyna.',
+        tags: ['İngilizce', 'Kelime oyunu', 'Akıllı tahta'],
+        liveUrl: '/word-drift/',
+        actionLabel: 'Oyunu oyna',
+    },
+    {
         title: 'Zeytin',
         subtitle: 'İngilizce konuşma sınavı',
         description:
